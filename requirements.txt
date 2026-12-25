@@ -1,0 +1,12 @@
+pandas
+numpy
+torch
+transformers
+datasets
+accelerate
+peft
+rapidfuzz
+datasketch
+scikit-learn
+PyYAML
+pytest
